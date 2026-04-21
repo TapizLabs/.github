@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="tapiz-labs.svg" alt="Tapiz Labs Logo" width="120" />
+  <img src="../tapiz-labs.svg" alt="Tapiz Labs Logo" width="120" />
   <h1>Tapiz Labs</h1>
   <p>Building practical tools for real‑world workflows — from document automation to smart attendance.</p>
 </div>
