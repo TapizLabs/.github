@@ -1,0 +1,19 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background: Removed corner radius (rx) -->
+  <rect width="128" height="128" fill="#603e18" />
+  
+  <!-- Top left icon -->
+  <rect x="28" y="28" width="28" height="28" rx="6" stroke="white" stroke-width="6" fill="none" />
+  <rect x="38" y="38" width="8" height="8" rx="2" fill="white" />
+  
+  <!-- Top right icon -->
+  <rect x="72" y="28" width="28" height="28" rx="6" stroke="white" stroke-width="6" fill="none" />
+  <rect x="82" y="38" width="8" height="8" rx="2" fill="white" />
+  
+  <!-- Bottom left icon -->
+  <rect x="28" y="72" width="28" height="28" rx="6" stroke="white" stroke-width="6" fill="none" />
+  <rect x="38" y="82" width="8" height="8" rx="2" fill="white" />
+  
+  <!-- Bottom right checkmark -->
+  <polyline points="76,84 84,92 100,72" stroke="white" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>
